@@ -17,6 +17,11 @@
 
     sops-nix.url = "github:Mic92/sops-nix";
 
+    rex = {
+      url = "https://pkgs.superlogical.com/rex/nix/stable.tar.gz";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
+
     nixpkgs-qbittorrent.url = "github:nixos/nixpkgs/nixos-25.11";
 
     bookorbit-open-plugins = {

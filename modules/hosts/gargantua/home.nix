@@ -2,6 +2,7 @@
   flake.homeModules.gargantua = {
     imports = with inputs.self.homeModules; [
       shell
+      rex
       neovim
     ];
     home.username = "maneesh";

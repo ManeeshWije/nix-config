@@ -2,6 +2,7 @@
   flake.homeModules.work-macbook = {
     imports = with inputs.self.homeModules; [
       shell
+      rex
       neovim
       ghostty
       aerospace
