@@ -34,7 +34,7 @@ _: {
       sops
       zip
       unzip
-      codex
+      unstable.codex
 
       nixd
       alejandra
