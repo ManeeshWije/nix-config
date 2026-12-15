@@ -2,8 +2,8 @@
   flake.homeModules.gargantua = {
     imports = with inputs.self.homeModules; [
       shell
-      rex
       neovim
+      yaziConfig
     ];
     home.username = "maneesh";
     home.homeDirectory = "/home/maneesh";

@@ -2,7 +2,7 @@
   flake.homeModules.tars = {
     imports = with inputs.self.homeModules; [
       shell
-      rex
+      yaziConfig
       neovim
     ];
     home.username = "maneesh";

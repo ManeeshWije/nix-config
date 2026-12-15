@@ -2,7 +2,7 @@
   flake.homeModules.endurance = {
     imports = with inputs.self.homeModules; [
       shell
-      rex
+      yaziConfig
       firefox
       neovim
       fonts
@@ -10,7 +10,7 @@
       noctalia
       ghostty
       tableplus
-      lunar-client
+      # lunar-client
     ];
     home.username = "maneesh";
     home.homeDirectory = "/home/maneesh";
