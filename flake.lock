@@ -35,11 +35,11 @@
     "dotfiles": {
       "flake": false,
       "locked": {
-        "lastModified": 1797349462,
-        "narHash": "sha256-lAWNrHEQU24yJSqS+N2IpYYKBa6oEtuwBkXKI4+9OlU=",
+        "lastModified": 1797526692,
+        "narHash": "sha256-HMVq0fk5cpHLJMoln2wV37U4g9hJnbQDbYKakU3GLfY=",
         "owner": "ManeeshWije",
         "repo": "dotfiles",
-        "rev": "1b5953b0d5d32801af6a4d2659e2a2416a47600b",
+        "rev": "08ee0b3911704d27e3d149f086826a1232a88c30",
         "type": "github"
       },
       "original": {
@@ -317,11 +317,11 @@
     },
     "nixpkgs-unstable": {
       "locked": {
-        "lastModified": 1797333387,
-        "narHash": "sha256-9v7b6pvlx1WyNgmmyRbquy/NZUev21epOQBK3x6jFUM=",
+        "lastModified": 1797460341,
+        "narHash": "sha256-NxW4dvb9hbBje56jymYsBWiG0ychvcbDJknuLDnO7zE=",
         "owner": "nixos",
         "repo": "nixpkgs",
-        "rev": "0e38b80e89954d74990f056730ca713b6d95cdd6",
+        "rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
         "type": "github"
       },
       "original": {
