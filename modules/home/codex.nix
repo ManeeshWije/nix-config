@@ -1,8 +1,5 @@
 _: {
   flake.homeModules.codexConfig = {dfRoot, ...}: {
-    xdg.configFile."codex" = {
-      source = dfRoot + /codex;
-      recursive = true;
-    };
+    home.file.".codex/config.toml".source = dfRoot + /codex/config.toml;
   };
 }
