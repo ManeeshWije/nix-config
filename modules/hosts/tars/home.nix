@@ -3,7 +3,6 @@
     imports = with inputs.self.homeModules; [
       shell
       yaziConfig
-      codexConfig
       neovim
     ];
     home.username = "maneesh";

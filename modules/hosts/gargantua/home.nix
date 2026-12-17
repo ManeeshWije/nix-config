@@ -4,7 +4,6 @@
       shell
       neovim
       yaziConfig
-      codexConfig
     ];
     home.username = "maneesh";
     home.homeDirectory = "/home/maneesh";

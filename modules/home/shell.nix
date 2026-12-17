@@ -61,6 +61,10 @@ _: {
       enable = true;
       syntaxHighlighting.enable = true;
 
+      shellAliases.codex = ''
+        codex -c tui.vim_mode_default=true -c 'tui.keymap.global.open_agents=["<","shift-<"]'
+      '';
+
       initContent = ''
         ${builtins.readFile (dfRoot + /zsh/.zshrc)}
 
