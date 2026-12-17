@@ -138,8 +138,9 @@
           volumes = [
             "bookorbit-app:/data"
             "/storage:/storage"
-            "${inputs.bookorbit-open-plugins}/indexers/project-gutenberg:/data/plugins/indexers/project-gutenberg:ro"
-            "${inputs.bookorbit-plugins-extra}/indexers/libgen:/data/plugins/indexers/libgen:ro"
+            "${inputs.bookorbit-open-plugins}/indexers/project-gutenberg:/data/plugins/indexers/project-gutenberg"
+            "${inputs.bookorbit-open-plugins}/indexers/librivox:/data/plugins/indexers/librivox"
+            "${inputs.bookorbit-plugins-extra}/indexers/libgen:/data/plugins/indexers/libgen"
           ];
 
           extraOptions = [
